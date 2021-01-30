@@ -1,5 +1,21 @@
 ### **Step 1:   Add Dependency**
 
+Add this in root build.gradle at the end of repositories:
+
+allprojects {
+> 
+    repositories {
+        ...
+        maven { url 'https://jitpack.io' }
+    }
+}
+
+Add it to your project:
+
+**implementation 'com.github.avishekmca:T19Device:1.1'**
+
+
+
 
 
 

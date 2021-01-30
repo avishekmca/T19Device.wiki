@@ -19,3 +19,7 @@ Attributes attributes=new Attributes();
 bluetooth = Bluetooth.getInstance(this, this);
 
 conn=new Conn(this,String dvc_id,bluetooth,attributes);
+
+### **Step 2:   Register and Unregister Receiver** 
+
+

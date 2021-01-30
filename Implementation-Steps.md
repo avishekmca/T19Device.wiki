@@ -16,6 +16,10 @@ Add it to your project:
 
 ![](https://github.com/avishekmca/T19Device/blob/main/wiki_img/img_1.PNG)
 
+### **Step 2:     Register Services**
+
+Add Services to manifiest file.
+
 
 
 

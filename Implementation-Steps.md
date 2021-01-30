@@ -20,7 +20,7 @@ Add it to your project:
 
 Add Services to manifiest file.
 
-
+![](https://github.com/avishekmca/T19Device/blob/main/wiki_img/img_2.PNG)
 
 
 

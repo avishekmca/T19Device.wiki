@@ -20,7 +20,7 @@ bluetooth = Bluetooth.getInstance(this, this);
 
 conn=new Conn(this,String dvc_id,bluetooth,attributes);
 
-### **Step 2:   Register and Unregister Receiver** 
+### **Step 3:   Register and Unregister Receiver** 
 
 ![](https://github.com/avishekmca/T19Device/blob/main/wiki_img/img_5.PNG)
 

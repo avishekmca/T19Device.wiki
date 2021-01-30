@@ -14,6 +14,8 @@ Add it to your project:
 
 **implementation 'com.github.avishekmca:T19Device:1.1'**
 
+![](https://github.com/avishekmca/T19Device/blob/main/wiki_img/img_1.PNG)
+
 
 
 

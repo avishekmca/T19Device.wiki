@@ -43,5 +43,5 @@ class MyTask extends TimerTask {
 Add this after conn.display(intent.getStringExtra(BluetoothLeService.EXTRA_DATA));
 Provides Conditions !attributes.getAlrt_wr_mac_id().matches("") && attributes.getAlrt_wr_mac_id().length() > 4.
 
-
+![](https://github.com/avishekmca/T19Device/blob/main/wiki_img/img_9.PNG)
 

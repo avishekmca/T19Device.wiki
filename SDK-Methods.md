@@ -2,3 +2,20 @@
 
 implements Activity with **implements** BleWrapperUiCallbacks
 
+![](https://github.com/avishekmca/T19Device/blob/main/wiki_img/img_4.PNG)
+
+### **Step 2:   Initialize variables**
+
+Conn conn;
+
+Bluetooth Bluetooth;
+
+private final String LIST_NAME = "NAME";
+
+private final String LIST_UUID = "UUID";
+
+Attributes attributes=new Attributes();
+
+bluetooth = Bluetooth.getInstance(this, this);
+
+conn=new Conn(this,String dvc_id,bluetooth,attributes);

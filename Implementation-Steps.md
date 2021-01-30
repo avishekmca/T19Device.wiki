@@ -22,6 +22,10 @@ Add Services to manifiest file.
 
 ![](https://github.com/avishekmca/T19Device/blob/main/wiki_img/img_2.PNG)
 
+### **Step 3:     Permissions**
+
+For BBX T19 library to work in your application, you should add the following permissions to your AndroidManifest.xml:
+
 
 
 

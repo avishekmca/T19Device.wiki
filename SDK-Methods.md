@@ -26,3 +26,11 @@ conn=new Conn(this,String dvc_id,bluetooth,attributes);
 
 ![](https://github.com/avishekmca/T19Device/blob/main/wiki_img/img_6.PNG)
 
+### **Step 4:   Service Binding**
+
+Intent gattServiceIntent = new Intent (this, BluetoothLeService.class);
+
+bindService(gattServiceIntent, mServiceConnection, BIND_AUTO_CREATE); 
+ 
+on uiSuccessfulWrite.
+

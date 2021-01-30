@@ -1,0 +1,1 @@
+To add this Device, **‘com.github.avishekmca:T19Device:1.1’** is         necessary to add on your project. Unless it will not work.

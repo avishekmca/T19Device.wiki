@@ -1,5 +1,4 @@
-### **Step 1:**
-Add this piece of code
+### **Step 1: Add this piece of code**
 
 int i = 4;
 
@@ -34,6 +33,15 @@ class MyTask extends TimerTask {
                 }
             }
         }
+     }
 }
-}
+
+### **Step 2: Fetching Contact Tracing Data**
+
+**attributes.getAlrt_wr_mac_id() & attributes.getCntct_dt()** returns Contact Tracing Data.
+
+Add this after conn.display(intent.getStringExtra(BluetoothLeService.EXTRA_DATA));
+Provides Conditions !attributes.getAlrt_wr_mac_id().matches("") && attributes.getAlrt_wr_mac_id().length() > 4.
+
+
 
